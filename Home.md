@@ -1,3 +1,5 @@
+## 1. Link Rear Window into your document
+
 ### Download / Hotlink
 
 From https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js
@@ -10,9 +12,7 @@ Great for inspecting on the fly without first needing to embed JS in your docume
 
 See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
 
-### Usage
-
-Link Rear Window into your document with one of the methods above.
+## 2. Usage
 
 To load the Rear Window panel, either in your HTML document or in your Firebug or Webkit console, type:
 
