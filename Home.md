@@ -1,43 +1,38 @@
-## Grabbing the JavaScript
+### Download / Hotlink
 
-#### Dynamically
+From https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js
 
-For one-off use, copy the following and paste into your Firebug or Webkit console:
+### Bookmarklet
 
-    var rwb = document.getElementsByTagName('body')[0];
-    var rws = document.createElement('script');
-    rws.src = 'https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js';
-    rwb.appendChild(rws);
+There's one [prepared here](http://bookmarklets.heroku.com/bookmarklets/1823). 
 
-#### Hotlinking
+Great for inspecting on the fly without first needing to embed JS in your document.
 
-Load Rear Window from this Github repository:
+See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
 
-    <script type="text/javascript" charset="utf-8"
-    src="https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js">
-    </script>
+### Usage
 
-Note, this is likely to be slower a bit slower than the downloading method.
+Link Rear Window into your document with one of the methods above.
 
-## Usage
-
-In your HTML document, or in your Firebug or Webkit console, type:
+To load the Rear Window panel, either in your HTML document or in your Firebug or Webkit console, type:
 
     Rear();
 
-To initialise Rear Window. 
+Or to load the panel starting on a particular variable, type:
 
-To start 
+    Rear('my_var');
 
-## Huh?
+Where `'my_var'` is the name of the variable, passed as a string.
 
-#### You have a "Native Function" variable type?
+### Questions
+
+#### What's a "Native Function" type?
 
 This is when the function is written in something like C, in the JavaScript engine itself, rather than is implemented in JavaScript code. To inspect these functions you'll need to view the uncompiled browser's source code.
 
-#### I want to change some of the CSS styles
+#### CSS?
 
-Rear Window remotely loads a CSS file into your document, but you can tell it where to look for its CSS if you want to change its styling.
+Rear Window remotely loads its CSS into your document, but you can override this by providing a `css` param.
 
     Rear({css: 'styles/myown.css'});
     Rear('my_var', {css: 'styles/myown.css'}); // initialising with a chosen variable
