@@ -1,6 +1,8 @@
-## Link Rear Window into your document
+### Link Rear Window into your document
 
-### Bookmarklet
+Use one of the following three methods to load the Rear Window JavaScript file into your document:
+
+**1. Bookmarklet**
 
 There's one [prepared here](http://bookmarklets.heroku.com/bookmarklets/1823). 
 
@@ -8,7 +10,7 @@ Great for inspecting on the fly without first needing to embed JS in your docume
 
 See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
 
-### Download
+**2. Download**
 
 From https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js
 
@@ -18,13 +20,13 @@ Save the file to somewhere on your computer, then add this into your document:
 
 Where `js/rear-window.js` is the location you saved the file to.
 
-### Hotlink
+**3. Hotlink**
 
 Copy and paste this into your document:
 
     <script type="text/javascript" charset="utf-8" src="https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js"></script>
 
-## Usage
+### Usage
 
 To load the Rear Window panel, either in your HTML document or in your Firebug or Webkit console, type:
 
@@ -36,7 +38,7 @@ Or to load the panel starting on a particular variable, type:
 
 Where `'my_var'` is the name of the variable, passed as a string.
 
-## Demos
+### Examples
 
 Download the complete Github repository:
 
@@ -44,7 +46,7 @@ Download the complete Github repository:
 
 Open the files in the `rear-window.js/demos` directory in a browser.
 
-## Questions
+### Questions
 
 #### What's a "Native Function" type?
 
