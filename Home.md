@@ -26,7 +26,7 @@ Copy and paste this into your document:
 
 ### Usage
 
-To load the Rear Window panel, either in your HTML document or in your Firebug or Webkit console, type:
+To load the Rear Window panel, either in your Firebug or Webkit console, or between `script` tags in your HTML document, type:
 
     Rear();
 
