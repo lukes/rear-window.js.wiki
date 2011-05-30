@@ -1,4 +1,4 @@
-## 1. Link Rear Window into your document
+## Link Rear Window into your document
 
 ### Bookmarklet
 
@@ -24,7 +24,7 @@ Copy and paste this into your document:
 
     <script type="text/javascript" charset="utf-8" src="https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js"></script>
 
-## 2. Usage
+## Usage
 
 To load the Rear Window panel, either in your HTML document or in your Firebug or Webkit console, type:
 
@@ -36,7 +36,15 @@ Or to load the panel starting on a particular variable, type:
 
 Where `'my_var'` is the name of the variable, passed as a string.
 
-### Questions
+## Demos
+
+Download the complete Github repository:
+
+    git clone git://github.com/lukes/rear-window.js.git
+
+Open the files in the `rear-window.js/demos` directory in a browser.
+
+## Questions
 
 #### What's a "Native Function" type?
 
