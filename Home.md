@@ -12,9 +12,11 @@ Great for inspecting on the fly. See [this Wikipedia article](http://en.wikipedi
 
 From https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js
 
-Save the file to somewhere on your computer, then add this into your document (replacing `js/rear-window.js` with the location you saved the file to):
+Save the file to somewhere on your computer, then add the following into your document:
 
     <script type="text/javascript" charset="utf-8" src="js/rear-window.js"></script>
+
+Replacing `js/rear-window.js` with the location you saved the file to:
 
 **3. Hotlink**
 
