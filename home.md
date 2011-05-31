@@ -42,7 +42,7 @@ Download the complete Github repository:
 
     git clone git://github.com/lukes/rear-window.js.git
 
-Open the files in `rear-window.js/demos` in a browser.
+Open the `.html` files in `rear-window.js/demos` in your web browser.
 
 ### Custom CSS
 
