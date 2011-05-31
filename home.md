@@ -51,7 +51,7 @@ Rear Window remotely loads its CSS into your document, but you can override this
     Rear({css: 'styles/myown.css'});
     Rear('my_var', {css: 'styles/myown.css'}); // initialising with a chosen variable
 
-Note, you probably want to look at the [uncompressed CSS](https://github.com/lukes/rear-window.js/raw/master/src/rear-window.src.css) to start you off
+Note, you probably want to look at the [uncompressed CSS](https://github.com/lukes/rear-window.js/raw/master/src/rear-window.src.css) to start you off in over-riding the styles.
 
 ### Questions
 
