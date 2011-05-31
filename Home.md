@@ -44,15 +44,15 @@ Download the complete Github repository:
 
 Open the files in `rear-window.js/demos` in a browser.
 
-### Questions
-
-#### What's a "Native Function" type?
-
-This is when the function is written in something like C, in the JavaScript engine itself, rather than is implemented in JavaScript code. To inspect these functions you'll need to view the uncompiled browser's source code.
-
-#### CSS?
+### Custom CSS
 
 Rear Window remotely loads its CSS into your document, but you can override this by providing a `css` param.
 
     Rear({css: 'styles/myown.css'});
     Rear('my_var', {css: 'styles/myown.css'}); // initialising with a chosen variable
+
+### Questions
+
+#### What's a "Native Function" type?
+
+This is when the function is written in something like C, in the JavaScript engine itself, rather than is implemented in JavaScript code. To inspect these functions you'll need to view the uncompiled browser's source code.
