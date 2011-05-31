@@ -1,4 +1,4 @@
-### Link Rear Window into your document
+### Linking Rear Window into your document
 
 Use one of the following three methods to load the Rear Window JavaScript file into your document:
 
