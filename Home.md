@@ -6,9 +6,7 @@ Use one of the following three methods to load the Rear Window JavaScript file i
 
 There's one [prepared here](http://bookmarklets.heroku.com/bookmarklets/1823). 
 
-Great for inspecting on the fly without first needing to embed JS in your document.
-
-See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
+Great for inspecting on the fly. See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
 
 **2. Download**
 
