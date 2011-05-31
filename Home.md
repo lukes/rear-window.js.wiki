@@ -1,14 +1,14 @@
-### Linking Rear Window into your document
+### Link rear-window.js into your document
 
 Use one of the following three methods to load the Rear Window JavaScript file into your document:
 
-**1. Bookmarklet**
+**By Bookmarklet**
 
 There's one [prepared here](http://bookmarklets.heroku.com/bookmarklets/1823). 
 
-Great for inspecting on the fly. See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
+Great for inspecting on the fly without altering your document. See [this Wikipedia article](http://en.wikipedia.org/wiki/Bookmarklet) for information about what Bookmarklets are.
 
-**2. Download**
+**By Downloading**
 
 From https://github.com/lukes/rear-window.js/raw/master/lib/rear-window.js
 
@@ -18,7 +18,7 @@ Save the file to somewhere on your computer, then add the following into your do
 
 Replace `js/rear-window.js` with the location you saved the file to.
 
-**3. Hotlink**
+**By Hotlinking**
 
 Copy and paste this into your document:
 
