@@ -48,8 +48,8 @@ Open the `.html` files in `rear-window.js/demos` in your web browser.
 
 Rear Window remotely loads its CSS into your document, but you can override this by providing a `css` param.
 
-    Rear({css: 'styles/myown.css'});
-    Rear('my_var', {css: 'styles/myown.css'}); // initialising with a chosen variable
+    Rear({css: 'style.css'});
+    Rear('my_var', {css: 'style.css'});
 
 Note, you probably want to look at the [uncompressed CSS](https://github.com/lukes/rear-window.js/raw/master/uncompressed/rear-window.src.css) to start you off in over-riding the styles.
 
