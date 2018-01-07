@@ -52,9 +52,3 @@ Rear Window remotely loads its CSS into your document, but you can override this
     Rear('my_var', {css: 'style.css'});
 
 Note, you probably want to look at the [uncompressed CSS](https://github.com/lukes/rear-window.js/raw/master/uncompressed/rear-window.src.css) to start you off in over-riding the styles.
-
-### Questions
-
-#### What's a "Native Function" type?
-
-This is when the function is written in something like C, in the JavaScript engine itself, rather than is implemented in JavaScript code. To inspect these functions you'll need to view the uncompiled browser's source code.
